@@ -1,0 +1,6 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+ Understand core machine learning algorithms such as linear regression, decision trees, and SVM.
